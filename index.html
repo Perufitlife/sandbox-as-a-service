@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sandbox-as-a-Service — Custom partner integration demos in 48h</title>
+<meta name="description" content="custom partner-ready integration sandboxes built in 48 hours. fixed scope, $499, money back in 7 days.">
+<meta property="og:title" content="Sandbox-as-a-Service — partner integration demos in 48h">
+<meta property="og:description" content="stop scheduling 'discovery calls'. ship a live sandbox that talks to your api in 48 hours. $499 fixed.">
+<style>
+  :root {
+    --bg: #0a0e1a;
+    --card: #111729;
+    --card-2: #161d35;
+    --accent: #5b8cff;
+    --accent-soft: rgba(91, 140, 255, 0.12);
+    --text: #e7ecf8;
+    --muted: #8a93ad;
+    --border: #1f2742;
+    --good: #4ade80;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+  }
+  .pill {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 999px;
+    margin-bottom: 24px;
+  }
+  h1 {
+    font-size: 38px;
+    line-height: 1.15;
+    margin: 0 0 18px;
+    letter-spacing: -0.01em;
+  }
+  h2 {
+    font-size: 22px;
+    margin: 56px 0 16px;
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-size: 17px;
+    margin: 0 0 8px;
+    color: var(--text);
+  }
+  p { color: var(--text); margin: 0 0 14px; }
+  .muted { color: var(--muted); }
+  .lead {
+    font-size: 18px;
+    color: #cdd4ea;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    margin: 16px 0;
+  }
+  .price {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin: 22px 0 6px;
+  }
+  .price .amount {
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .price .note {
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .cta {
+    display: inline-block;
+    background: var(--accent);
+    color: #06112a;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 14px 22px;
+    border-radius: 10px;
+    margin: 14px 0 6px;
+    transition: transform 0.08s ease, filter 0.15s ease;
+  }
+  .cta:hover {
+    text-decoration: none;
+    filter: brightness(1.06);
+    transform: translateY(-1px);
+  }
+  .cta-sub {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 0;
+  }
+  ul.plain {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  ul.plain li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    color: #cdd4ea;
+  }
+  ul.plain li:last-child { border-bottom: 0; }
+  ul.plain li b { color: var(--text); font-weight: 600; }
+  .demo-frame {
+    width: 100%;
+    height: 520px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #000;
+    margin-top: 10px;
+  }
+  .demo-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 14px;
+    font-size: 14px;
+  }
+  .faq-item {
+    border-top: 1px solid var(--border);
+    padding: 18px 0;
+  }
+  .faq-item:first-child { border-top: 0; padding-top: 4px; }
+  .faq-q {
+    font-weight: 600;
+    color: var(--text);
+    margin: 0 0 6px;
+  }
+  .faq-a { color: #cdd4ea; margin: 0; }
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 14px;
+  }
+  footer a { color: var(--muted); }
+  footer a:hover { color: var(--accent); }
+  .story {
+    background: var(--card-2);
+    border-left: 3px solid var(--accent);
+    padding: 18px 22px;
+    margin: 22px 0 8px;
+    border-radius: 0 10px 10px 0;
+  }
+  .story p { margin: 0 0 10px; color: #cdd4ea; }
+  .story p:last-child { margin: 0; }
+  @media (max-width: 540px) {
+    h1 { font-size: 30px; }
+    .wrap { padding: 36px 18px 64px; }
+    .demo-frame { height: 420px; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <span class="pill">sandbox-as-a-service</span>
+  <h1>your partner asks "can you show me what this looks like?" ship them a live sandbox in 48 hours.</h1>
+  <p class="lead">i build custom integration sandboxes for founders running inbound partnership conversations. fixed scope. $499. money back if you say no in 7 days.</p>
+
+  <div class="story">
+    <p>yesterday a ceo dmed me about partnering between his platform and my api. default move would have been: schedule a call, screen-share something rough, send a "sample" later that week.</p>
+    <p>instead i opened a repo and shipped a working sandbox in 90 minutes. it hit his endpoints live and rendered the response inside a ui that looked like his product.</p>
+    <p>the conversation flipped. it stopped being "show me what this looks like" and started being "what's the commercial shape." that's the asset i build for other founders now.</p>
+  </div>
+
+  <div class="price">
+    <span class="amount">$499</span>
+    <span class="note">one-time, fixed scope, no retainer</span>
+  </div>
+  <a class="cta" href="https://buy.stripe.com/aFa7sLc243Amf0Z5v4cAo0l">buy now and book your kickoff call</a>
+  <p class="cta-sub">stripe checkout. you'll get a calendly link on the receipt.</p>
+
+  <h2>what you actually get</h2>
+  <div class="card">
+    <ul class="plain">
+      <li><b>30-minute discovery call.</b> we map your api, the partner you're chasing, and what their product looks like.</li>
+      <li><b>a single-page sandbox</b> that calls your endpoints live and renders the response in a ui similar to the target partner.</li>
+      <li><b>deployed to github pages</b> or your own domain. public repo, mit license, your name on it.</li>
+      <li><b>a readme i write for you</b> with proposed commercial shapes: rev share, flat license, per-mau, barter. you pick.</li>
+      <li><b>permission forever.</b> use the sandbox in any partnership pitch, deck, or sales call for the rest of time.</li>
+      <li><b>48-hour turnaround</b> from kickoff call to deployed url.</li>
+      <li><b>money back</b> if you say no within 7 days of delivery. no questions.</li>
+    </ul>
+  </div>
+
+  <h2>real example shipped this week</h2>
+  <p>on may 12, 2026 a ceo at skyx international reached out about a partnership with my project rotatepilot. here's the sandbox i shipped him in 90 minutes:</p>
+  <iframe class="demo-frame" src="https://perufitlife.github.io/rotatepilot-skyx-sandbox/" loading="lazy" title="skyx x rotatepilot sandbox"></iframe>
+  <div class="demo-links">
+    <a href="https://perufitlife.github.io/rotatepilot-skyx-sandbox/" target="_blank" rel="noopener">open it full screen →</a>
+    <a href="https://github.com/Perufitlife/rotatepilot-skyx-sandbox" target="_blank" rel="noopener">source on github →</a>
+  </div>
+
+  <h2>questions you probably have</h2>
+  <div class="card">
+
+    <div class="faq-item">
+      <p class="faq-q">what if i don't have a public api yet?</p>
+      <p class="faq-a">we can still ship something. on the discovery call i'll figure out whether to stub the responses, hit a private endpoint with a temp token, or fake the data for the demo. the goal is a thing your partner can click, not architectural purity.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">why $499 and not $5,000?</p>
+      <p class="faq-a">it takes me a day of focused work, not a week. i'd rather ship five of these than one over-priced one. if you need ongoing partner-eng work after delivery we can talk separately.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">who owns the code?</p>
+      <p class="faq-a">you do. mit license, your github org if you want it there, your repo. i keep permission to link to it as portfolio. that's the only string.</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">what if the partner ghosts me anyway?</p>
+      <p class="faq-a">the sandbox is yours forever. drop it into the next conversation. founders who use one of these in the first reply close partnerships faster than ones who promise "i'll send a demo next week."</p>
+    </div>
+
+  </div>
+
+  <h2>ready when you are</h2>
+  <p>if you have a partnership inbound sitting in your dms right now, the worst thing you can do is reply "let's hop on a call." reply with a link they can click.</p>
+  <a class="cta" href="https://buy.stripe.com/aFa7sLc243Amf0Z5v4cAo0l">buy the sandbox — $499</a>
+  <p class="cta-sub">48 hours from kickoff. money back in 7 days if it didn't help.</p>
+
+  <footer>
+    built by renzo madueno · <a href="mailto:hello@rotatepilot.com">hello@rotatepilot.com</a> · <a href="https://github.com/Perufitlife" target="_blank" rel="noopener">github.com/Perufitlife</a>
+  </footer>
+
+</main>
+</body>
+</html>
